@@ -1,0 +1,138 @@
+<html>
+<title>My Page</title>
+<body>
+<h>This is <b>Heading</b></h><br>
+<p1>This is <i>Paragraph</i></p1><br>
+<p2>This is another <u>Paragraph</u></p2>
+<div class="table-container">
+<table>
+<thead>
+<td>Sr. No</td>
+<td>Customer Name</td>
+<td>Customer Id</td>
+<td>Product Id</td>
+<td>Product Price</td>
+<td>Order Date</td>
+<td>Status</td>
+</thead>
+<tbody>
+<tr>
+<td>1.</td>
+<td> <img src="C:\Users\HP\Desktop\html\myimage.jpeg"><br>Sumbal Saleem</td>
+<td>3740541697204</td>
+<td>AJK-234566</td>
+<td>$78</td>
+<td>13-02-2026</td>
+<td><button onclick="myfunction()">Check Status</button></td>
+</tr>
+<tr>
+    <td>2.</td>
+<td> <img src="C:\Users\HP\Desktop\html\myimage.jpeg"><br>Sumbal Saleem</td>
+<td>3740541697204</td>
+<td>HGJ-278566</td>
+<td>$90</td>
+<td>23-01-2026</td>
+<td><button>Check Status</button></td>
+</tr>
+<tr>
+    <td>3.</td>
+<td> <img src="C:\Users\HP\Desktop\html\myimage.jpeg"><br>Sumbal Saleem</td>
+<td>3740541697204</td>
+<td>FHR-243566</td>
+<td>$100</td>
+<td>17-02-2026</td>
+<td><button onclick="myfunction()">Check Status</button></td>
+</tr>
+<tr>
+    <td>4.</td>
+<td> <img src="C:\Users\HP\Desktop\html\myimage.jpeg"><br>Sumbal Saleem</td>
+<td>3740541697204</td>
+<td>JHR-2587666</td>
+<td>$678</td>
+<td>11-02-2026</td>
+<td><button>Check Status</button></td>
+</tr>
+<tr>
+    <td>5.</td>
+<td> <img src="C:\Users\HP\Desktop\html\myimage.jpeg"><br>Sumbal Saleem</td>
+<td>3740541697204</td>
+<td>EWR-2434566</td>
+<td>$98</td>
+<td>10-01-2026</td>
+<td><button>Check Status</button></td>
+</tr>
+</tbody></div>
+</table>
+</body>
+
+<style>
+img {
+height: 36px;width: 36px;
+border-radius: 50px;
+margin-right: 5rem;
+vertical-align: middle;
+}
+thead {
+color: rgb(141, 12, 12);
+justify-content: center;
+padding: 8rem 1rem;
+}
+tbody {
+    color: rgb(7, 52, 52);
+    justify-content: center;
+    align-items: center;
+    margin: .8rem auto;
+}
+table {
+    padding: 1rem;
+    width: 90vw;
+    height: 20vh;
+    background-color: antiquewhite;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 .4rem .8rem;
+    border-radius: .8rem;
+    justify-content: end;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+thead {
+    font-size: large;
+    font-weight: bold;
+}
+tr:hover {
+background-color: black;
+color: aquamarine;
+}
+.table-container {
+    overflow: scroll;
+}
+h {
+color: pink;
+background-color: green;
+}
+p1 {
+color: brown;
+background-color: yellow;
+}
+body {
+    background-image: url('C:\Users\HP\Desktop\html\myimage.jpeg');
+}
+button {
+    background-color: aquamarine;
+    color: blue;
+    border-radius: 10px;
+}
+button:hover {
+    background-color: white;
+    color: green;
+}
+button:active {
+    background-color: violet;
+    color: beige;
+}
+</style>
+<script>
+    function myfunction() {
+        alert('Your Order is confirmed!');
+    }
+</script>
+</html>
